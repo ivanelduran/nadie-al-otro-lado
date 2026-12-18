@@ -1,0 +1,62 @@
+# Cita de este repositorio.
+# GitHub muestra el botón «Cite this repository» automáticamente con este archivo en la raíz.
+# Tras archivar el primer Release en Zenodo, completar el DOI y volver a subir el archivo.
+
+cff-version: 1.2.0
+message: "Si usa esta tesis, cítela como se indica a continuación."
+
+title: "Nadie al otro lado: experiencia, agencia y fiabilidad en los modelos de lenguaje"
+
+authors:
+  - family-names: "Duran"
+    given-names: "Ivan Elias"
+
+type: dataset   # el repositorio archiva y distribuye la obra; la cita bibliográfica va en preferred-citation
+
+repository-code: "https://github.com/ivanelduran/nadie-al-otro-lado"
+
+abstract: >-
+  Tesis sobre los modelos de lenguaje desplegados: no hay experiencia subjetiva
+  en los sistemas desplegados (veredicto categórico con condiciones de
+  reapertura declaradas); ejecución instrumental sin gobierno endógeno de metas
+  en el módulo; y un piso de fiabilidad exigible hoy no garantizado, con modos
+  de fallo documentados. Cada veredicto lleva su estatuto epistémico declarado
+  (categórico / posición / abierto) y sus condiciones de reapertura. Elaborada
+  en rondas adversarias entre instancias de LLM con dirección y auditoría
+  humanas (véase PROCESO.md y la nota de génesis de la tesis).
+
+keywords:
+  - LLM
+  - consciousness
+  - subjective-experience
+  - agency
+  - reliability
+  - agnotology
+  - philosophy-of-mind
+  - epistemology
+  - GLM
+
+license: CC-BY-4.0
+
+version: 1.0.0
+date-released: "2026-12-12"
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"   # REEMPLAZAR: DOI que emite Zenodo tras archivar el primer Release
+    description: "DOI de archivo (Zenodo)"
+
+preferred-citation:
+  title: "Nadie al otro lado: experiencia, agencia y fiabilidad en los modelos de lenguaje"
+  authors:
+    - family-names: "Duran"
+      given-names: "Ivan Elias"
+  type: thesis
+  year: 2026
+  month: 12
+  version: 1.0.0
+  publisher:
+    name: "Publicación electrónica independiente (GitHub / Zenodo)"
+  repository-code: "https://github.com/ivanelduran/nadie-al-otro-lado"
+  doi: "10.5281/zenodo.XXXXXXX"   # REEMPLAZAR: mismo DOI que arriba
+  notes: "Edición electrónica gratuita, licencia CC BY 4.0. Sobre el proceso de producción, véase PROCESO.md"
